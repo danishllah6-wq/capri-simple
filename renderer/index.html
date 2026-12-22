@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Capri Desktop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Desktop companion character -->
+  <div id="companion" class="companion" role="button" aria-label="Capri" tabindex="0">
+    <div class="shadow"></div>
+    <div class="body"></div>
+    <div class="head">
+      <div class="face">
+        <div class="eye eye-left"></div>
+        <div class="eye eye-right"></div>
+        <div class="mouth"></div>
+        <div class="blush blush-left"></div>
+        <div class="blush blush-right"></div>
+      </div>
+      <div class="hair"></div>
+    </div>
+    <div class="status" id="status">hanging out</div>
+    <div class="idle-label" id="idleLabel"></div>
+  </div>
+
+  <!-- Chat panel -->
+  <div id="chatPanel" class="chat-panel hidden">
+    <div class="panel-header">
+      <span id="hTalk">Talk to Capri</span>
+      <button id="btnCloseChat" class="btn-close" aria-label="Close">&#215;</button>
+    </div>
+    <div id="chatLog" class="chat-log"></div>
+    <div class="chat-input-row">
+      <input type="text" id="chatInput" class="chat-input" placeholder="" autocomplete="off" />
+      <button id="btnSend" class="btn-send" aria-label="Send"></button>
+    </div>
+  </div>
+
+  <!-- Settings panel -->
+  <div id="settingsPanel" class="settings-panel hidden">
+    <div class="panel-header">
+      <span id="hSettings">Settings</span>
+      <button id="btnCloseSettings" class="btn-close" aria-label="Close">&#215;</button>
+    </div>
+    <div class="settings-group">
+      <label id="lblLanguage">Language</label>
+      <div class="lang-buttons">
+        <button class="lang-btn" data-lang="en" id="langEn">English</button>
+        <button class="lang-btn" data-lang="ms" id="langMs">Bahasa Malaysia</button>
+      </div>
+    </div>
+    <div class="settings-group">
+      <label id="lblAlwaysOnTop">Always on top</label>
+      <button class="toggle" id="toggleAot" aria-pressed="true">On</button>
+    </div>
+  </div>
+
+  <!-- Top bar (minimal chrome) -->
+  <div id="topBar" class="top-bar">
+    <span id="appTitle">Capri Desktop</span>
+    <div class="top-actions">
+      <button id="btnSettings" class="icon-btn" aria-label="Settings">&#9881;</button>
+      <button id="btnMinimize" class="icon-btn" aria-label="Minimize">&#9633;</button>
+      <button id="btnClose" class="icon-btn close" aria-label="Close">&#215;</button>
+    </div>
+  </div>
+
+  <div id="scrim" class="scrim"></div>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

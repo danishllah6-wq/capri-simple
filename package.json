@@ -1,0 +1,21 @@
+{
+  "name": "capri-simple",
+  "productName": "Capri Desktop",
+  "version": "1.0.0",
+  "description": "A simple desktop companion with Bahasa Malaysia support",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "allowScripts": {
+    "electron@31.7.7": true
+  }
+}
